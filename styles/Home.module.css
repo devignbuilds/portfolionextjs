@@ -1,0 +1,23 @@
+.container {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.name {
+  font-size: 48px;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #888;
+}
+
+.image {
+  border-radius: 50%;
+  border: 2px solid #222;
+}

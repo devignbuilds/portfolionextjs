@@ -1,0 +1,25 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background: rgba(20, 20, 30, 0.6);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  color: #fff;
+}
+
+.links a {
+  margin-left: 30px;
+  color: #aaa;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: #fff;
+}
